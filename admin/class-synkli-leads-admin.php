@@ -68,7 +68,7 @@ class Synkli_Leads_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function enqueue_styles() {
+	public function synkli_leads_enqueue_styles() {
 
 		wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/synkli-leads-admin.css', array(), $this->version, 'all' );
 
@@ -79,7 +79,7 @@ class Synkli_Leads_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function enqueue_scripts() {
+	public function synkli_leads_enqueue_scripts() {
 
 		wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-leads-admin.js', array( 'jquery' ), $this->version, false );
 
