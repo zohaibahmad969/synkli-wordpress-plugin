@@ -55,7 +55,7 @@ function synkli_leads_deactivate_synkli_leads() {
 	Synkli_Leads_Deactivator::deactivate();
 }
 
-register_activation_hook( __FILE__, '_synkli_leadsactivate_synkli_leads' );
+register_activation_hook( __FILE__, 'synkli_leads_activate_synkli_leads' );
 register_deactivation_hook( __FILE__, 'synkli_leads_deactivate_synkli_leads' );
 
 /**
