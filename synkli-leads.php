@@ -41,7 +41,7 @@ define( 'SYNKLI_LEADS_VERSION', '1.0.0' );
  * The code that runs during plugin activation.
  * This action is documented in includes/class-synkli-leads-activator.php
  */
-function activate_synkli_leads() {
+function synkli_leads_activate_synkli_leads() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-synkli-leads-activator.php';
 	Synkli_Leads_Activator::activate();
 }
@@ -50,13 +50,13 @@ function activate_synkli_leads() {
  * The code that runs during plugin deactivation.
  * This action is documented in includes/class-synkli-leads-deactivator.php
  */
-function deactivate_synkli_leads() {
+function synkli_leads_deactivate_synkli_leads() {
 	require_once plugin_dir_path( __FILE__ ) . 'includes/class-synkli-leads-deactivator.php';
 	Synkli_Leads_Deactivator::deactivate();
 }
 
-register_activation_hook( __FILE__, 'activate_synkli_leads' );
-register_deactivation_hook( __FILE__, 'deactivate_synkli_leads' );
+register_activation_hook( __FILE__, '_synkli_leadsactivate_synkli_leads' );
+register_deactivation_hook( __FILE__, 'synkli_leads_deactivate_synkli_leads' );
 
 /**
  * The core plugin class that is used to define internationalization,
@@ -73,10 +73,10 @@ require plugin_dir_path( __FILE__ ) . 'includes/class-synkli-leads.php';
  *
  * @since    1.0.0
  */
-function run_synkli_leads() {
+function synkli_leads_run_synkli_leads() {
 
 	$plugin = new Synkli_Leads();
 	$plugin->run();
 
 }
-run_synkli_leads();
+synkli_leads_run_synkli_leads();
