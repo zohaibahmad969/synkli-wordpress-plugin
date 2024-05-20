@@ -12,6 +12,9 @@
  * @subpackage Synkli_Leads/admin/partials
  */
 
+
+ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+ 
 ?>
 
 <div class="synkli-wrap synkli-dashboard">

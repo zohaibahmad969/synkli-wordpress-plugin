@@ -1,3 +1,23 @@
+<?php
+
+/**
+ * Provide a admin area view for the plugin Navbar
+ *
+ * This file is used to markup the admin-facing aspects of the plugin.
+ *
+ * @link       https://https://www.synkli.com
+ * @since      1.0.0
+ *
+ * @package    Synkli_Leads
+ * @subpackage Synkli_Leads/admin/partials
+ */
+
+
+ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+ 
+?>
+
+
 <ul class="synkli-navbar">
     <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=synkli_leads') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=synkli_leads' ) ); ?>'">
         <span class="dashicons dashicons-screenoptions"></span>

@@ -1,3 +1,21 @@
+<?php
+
+/**
+ * Provide a admin area view for the plugin menu Shortcode
+ *
+ * This file is used to markup the admin-facing aspects of the plugin.
+ *
+ * @link       https://https://www.synkli.com
+ * @since      1.0.0
+ *
+ * @package    Synkli_Leads
+ * @subpackage Synkli_Leads/admin/partials
+ */
+
+
+ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+ 
+?>
 
 <div class="synkli-wrap synkli-dashboard">
     <div class="synkli-header">
