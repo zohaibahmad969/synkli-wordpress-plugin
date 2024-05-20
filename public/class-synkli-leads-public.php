@@ -111,7 +111,7 @@ class Synkli_Leads_Public {
 	public function synkli_send_email_callback() {
 
 		// Verify nonce
-		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( $_POST['synkli_email_nonce'], 'synkli_send_email' ) ) {
+		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( sanitize_text_field( wp_unslash ( $_POST['prefix_nonce'] ) ), 'synkli_send_email' ) ) {
 			// Nonce verification failed, handle the error
 			wp_send_json_error( 'Nonce verification failed' );
 		}
