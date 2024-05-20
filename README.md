@@ -41,6 +41,23 @@ Unlock the power of seamless lead generation and management with SYNKLI Leads, t
 * WordPress version 4.7 or higher.
 * SYNKLI CRM account with API access.
 
+== Third-Party Services ==
+
+This plugin relies on a third-party service to perform certain functions. Specifically, it interacts with the Synkli API to create leads. When a user submits the synkli leads form, data is sent to the Synkli CRM API.
+
+==  Service Details ==
+
+* Service Name: Synkli CRM API
+* Domain: `https://api.synkli.com.au`
+* Endpoint Used: `/api/third-party/lead/create`
+* Purpose: To create leads when users perform specific actions in the plugin.
+
+== Data Transmission ==
+
+Data sent to the Synkli API includes user information necessary for lead creation. This may include personal data such as names, email addresses, and other contact details. Users should ensure that their use of this plugin complies with relevant data protection laws.
+
+By using this plugin, you agree to the terms and conditions set forth by Synkli and acknowledge that data will be transmitted to and processed by Synkli as described in their privacy policy and terms of use.
+
 == Support ==
 
 For any queries or assistance regarding the SYNKLI Leads plugin, feel free to contact our support team at support@synkli.com.au
