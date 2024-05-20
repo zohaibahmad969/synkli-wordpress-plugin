@@ -111,23 +111,24 @@ class Synkli_Leads_Public {
 	public function synkli_send_email_callback() {
 
 		// Verify nonce
-		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( sanitize_text_field( wp_unslash ( $_POST['prefix_nonce'] ) ), 'synkli_send_email' ) ) {
+		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['synkli_email_nonce'] ) ), 'synkli_send_email' ) ) {
 			// Nonce verification failed, handle the error
 			wp_send_json_error( 'Nonce verification failed' );
 		}
+
 		
         // Retrieve form data
-        $first_name = isset($_POST['first_name']) ? sanitize_text_field($_POST['first_name']) : '';
-        $last_name = isset($_POST['last_name']) ? sanitize_text_field($_POST['last_name']) : '';
-        $email = isset($_POST['email']) ? sanitize_email($_POST['email']) : '';
-        $phone = isset($_POST['phone']) ? sanitize_text_field($_POST['phone']) : '';
-        $message = isset($_POST['message']) ? sanitize_textarea_field($_POST['message']) : '';
+        $first_name = isset($_POST['first_name']) ? sanitize_text_field( wp_unslash( $_POST['first_name'] ) ) : '';
+        $last_name = isset($_POST['last_name']) ? sanitize_text_field( wp_unslash( $_POST['last_name'] ) ) : '';
+        $email = isset($_POST['email']) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+        $phone = isset($_POST['phone']) ? sanitize_text_field( wp_unslash( $_POST['phone'] ) ) : '';
+        $message = isset($_POST['message']) ? sanitize_textarea_field( wp_unslash( $_POST['message'] ) ) : '';
 
         // Email configuration
-        $to = get_option('synkli_email_to') !== '' ? get_option('synkli_email_to') : get_option('admin_email');
-		$from = get_option('synkli_email_from') !== '' ? get_option('synkli_email_from') : get_option('admin_email');
-		$subject = get_option('synkli_email_subject') !== '' ? get_option('synkli_email_subject') : 'Synkli Form Submission';
-		$email_format = get_option('synkli_email_format') !== '' ? get_option('synkli_email_format') : 'html';
+        $to = !empty(get_option('synkli_email_to')) ? get_option('synkli_email_to') : get_option('admin_email');
+		$from = !empty(get_option('synkli_email_from')) ? get_option('synkli_email_from') : get_option('admin_email');
+		$subject = !empty(get_option('synkli_email_subject')) ? get_option('synkli_email_subject') : 'Synkli Form Submission';
+		$email_format = !empty(get_option('synkli_email_format')) ? get_option('synkli_email_format') : 'html';
 
 		$content_type = $email_format === 'html' ? 'text/html' : 'text/plain';
 		$headers = array(
@@ -136,14 +137,17 @@ class Synkli_Leads_Public {
 		);
 
         // Email body
-        $body = "First Name: $first_name<br>";
-        $body .= "Last Name: $last_name<br>";
-        $body .= "Email: $email<br>";
-        $body .= "Phone: $phone<br>";
-        $body .= "Message:<br>$message<br>";
+		$body  = "First Name: " . esc_html( $first_name ) . "<br>";
+		$body .= "Last Name: " . esc_html( $last_name ) . "<br>";
+		$body .= "Email: " . esc_html( $email ) . "<br>";
+		$body .= "Phone: " . esc_html( $phone ) . "<br>";
+		$body .= "Message:<br>" . nl2br( esc_html( $message ) ) . "<br>";
 
         // Send email
         $sent = wp_mail($to, $subject, $body, $headers);
+
+		// Remove the content type filter after sending the email
+		remove_filter( 'wp_mail_content_type', function() { return 'text/html'; } );
 
         // Send JSON response
         if ($sent) {
