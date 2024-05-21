@@ -55,8 +55,8 @@ class Synkli_Leads_Public {
 		// Register shortcode for synkli form leads
         add_shortcode( 'synkli_leads_form', array( $this, 'synkli_leads_shortcode_handler' ) );
 
-		add_action('wp_ajax_synkli_send_email', array($this, 'synkli_send_email_callback'));
-        add_action('wp_ajax_nopriv_synkli_send_email', array($this, 'synkli_send_email_callback')); // For non-logged-in users
+		add_action('wp_ajax_synkli_send_email', array($this, 'synkli_leads_send_email_callback'));
+        add_action('wp_ajax_nopriv_synkli_send_email', array($this, 'synkli_leads_send_email_callback')); // For non-logged-in users
 
 	}
 
@@ -108,7 +108,7 @@ class Synkli_Leads_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function synkli_send_email_callback() {
+	public function synkli_leads_send_email_callback() {
 
 		// Verify nonce
 		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['synkli_email_nonce'] ) ), 'synkli_send_email' ) ) {
