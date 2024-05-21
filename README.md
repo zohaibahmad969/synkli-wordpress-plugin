@@ -80,7 +80,7 @@ The SYNKLI Leads plugin is provided as-is, without any warranty or guarantee. We
 
 == Credits ==
 
-Developed by MMMK Technologies Pvt Ltd.
+Developed by Synkli.
 
 == Download ==
 You can download the latest version of the SYNKLI Leads plugin from the WordPress plugin repository.
