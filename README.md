@@ -63,7 +63,7 @@ This plugin relies on a third-party service to perform certain functions. Specif
 
 == Data Transmission ==
 
-Data sent to the Synkli API includes user information necessary for lead creation. This may include personal data such as names, email addresses, and other contact details. Users should ensure that their use of this plugin complies with relevant data protection laws.
+Data sent to the Synkli API includes user information necessary for lead creation. This may include personal data such as names, email addresses, phone, message, and other contact details. Users should ensure that their use of this plugin complies with relevant data protection laws.
 
 By using this plugin, you agree to the terms and conditions set forth by Synkli and acknowledge that data will be transmitted to and processed by Synkli as described in their [privacy policy](https://synkli.com.au/privacy-policy/) and [terms of use](https://synkli.com.au/terms-and-conditions/).
 
@@ -89,6 +89,20 @@ This plugin is free software; you can redistribute it and/or modify it under the
 This plugin is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License along with this plugin; if not, see [http://www.gnu.org/licenses/gpl-2.0.html](http://www.gnu.org/licenses/gpl-2.0.html).
+
+
+== Included Libraries ==
+
+== International Telephone Input ==
+* **Version**: 23.0.10
+* **Repository**: [https://github.com/jackocnr/intl-tel-input](https://github.com/jackocnr/intl-tel-input)
+* **License**: MIT License
+
+== jQuery Inputmask ==
+* **Version**: 5.0.9
+* **Repository**: [https://github.com/RobinHerbots/Inputmask](https://github.com/RobinHerbots/Inputmask)
+* **License**: MIT License
+
 
 == Disclaimer ==
 The SYNKLI Leads plugin is provided as-is, without any warranty or guarantee. We shall not be liable for any damages or losses arising from the use or misuse of this plugin.

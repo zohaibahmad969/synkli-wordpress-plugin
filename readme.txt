@@ -64,7 +64,7 @@ This plugin relies on a third-party service to perform certain functions. Specif
 
 == Data Transmission ==
 
-Data sent to the Synkli API includes user information necessary for lead creation. This may include personal data such as names, email addresses, and other contact details. Users should ensure that their use of this plugin complies with relevant data protection laws.
+Data sent to the Synkli API includes user information necessary for lead creation. This may include personal data such as names, email addresses, phone, message, and other contact details. Users should ensure that their use of this plugin complies with relevant data protection laws.
 By using this plugin, you agree to the terms and conditions set forth by Synkli and acknowledge that data will be transmitted to and processed by Synkli as described in their [privacy policy](https://synkli.com.au/privacy-policy/) and [terms of use](https://synkli.com.au/terms-and-conditions/).
 
 == Support ==
