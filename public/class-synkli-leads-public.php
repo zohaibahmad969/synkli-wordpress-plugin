@@ -73,6 +73,14 @@ class Synkli_Leads_Public {
 
 		wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/synkli-leads-public.css', array(), $this->version, 'all' );
 
+		// Check for custom CSS and add it inline if it exists
+		if (get_option('synkli_form_style_type') === 'synkli-style-custom') {
+			$custom_css = get_option('synkli_custom_css');
+			if (!empty($custom_css)) {
+				wp_add_inline_style($this->plugin_name, $custom_css);
+			}
+		}
+
 		wp_enqueue_style( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'css/intlTelInput.css', array(), $this->version, 'all' );
 
 	}

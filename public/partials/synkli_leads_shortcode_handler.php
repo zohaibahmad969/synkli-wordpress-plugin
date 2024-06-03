@@ -73,8 +73,3 @@
 
 
     $output .= '</div>';
-	
-    
-	if(get_option('synkli_form_style_type') === 'synkli-style-custom'){
-		$output .=  '<style>' . get_option('synkli_custom_css') . '</style>';
-	}
