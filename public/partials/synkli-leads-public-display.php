@@ -11,6 +11,10 @@
  * @package    Synkli_Leads
  * @subpackage Synkli_Leads/public/partials
  */
+
+ 
+ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+
 ?>
 
 <!-- This file should primarily consist of HTML with a little bit of PHP. -->

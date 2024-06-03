@@ -1,5 +1,8 @@
 <?php
 
+
+	if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+
 	// Generate the HTML for the form
     $output = '<div class="' . (get_option("synkli_form_style_type") !== 'synkli-style-custom' ? 'synkli-form-container' : '') . ' '.get_option("synkli_form_style_type").' ">';
 

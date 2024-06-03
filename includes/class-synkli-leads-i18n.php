@@ -24,6 +24,10 @@
  * @subpackage Synkli_Leads/includes
  * @author     Zohaib Ahmad <zohaibahmad969@gmail.com>
  */
+
+ 
+ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
+ 
 class Synkli_Leads_i18n {
 
 
