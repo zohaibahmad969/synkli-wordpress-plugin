@@ -111,6 +111,7 @@ jQuery(document).ready(function($) {
         // Prevent the default form submission
         event.preventDefault();
 		$(".synkli-form-error-message").html('');
+		$(".synkli-form-success-message, .synkli-form-error-message").hide();
 
 		let crnt = $(this);
         var apiKey = crnt.find("#synkli_api_key").val();
