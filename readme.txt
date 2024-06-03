@@ -82,7 +82,13 @@ If you have any suggestions, feature requests, or would like to contribute to th
 
 == License ==
 
-This plugin is released under the GNU General Public License v3.0 or later.
+This plugin is licensed under the GNU General Public License v2.0 or later.
+
+This plugin is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+
+This plugin is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this plugin; if not, see [http://www.gnu.org/licenses/gpl-2.0.html](http://www.gnu.org/licenses/gpl-2.0.html).
 
 == Disclaimer ==
 The SYNKLI Leads plugin is provided as-is, without any warranty or guarantee. We shall not be liable for any damages or losses arising from the use or misuse of this plugin.
