@@ -23,7 +23,7 @@
 
  
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
- 
+
 class Synkli_Leads_Public {
 
 	/**
@@ -84,8 +84,8 @@ class Synkli_Leads_Public {
 	 */
 	public function synkli_leads_enqueue_scripts() {
 
-		wp_enqueue_script( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'js/intlTelInput.min.js', array( 'jquery' ), $this->version, false );
-		wp_enqueue_script( $this->plugin_name . '-inputmask', plugin_dir_url( __FILE__ ) . 'js/jquery.inputmask.bundle.min.js', array( 'jquery' ), $this->version, false );
+		wp_enqueue_script( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'js/intlTelInput.js', array( 'jquery' ), $this->version, false );
+		wp_enqueue_script( $this->plugin_name . '-inputmask', plugin_dir_url( __FILE__ ) . 'js/jquery.inputmask.js', array( 'jquery' ), $this->version, false );
 		wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-leads-public.js', array( 'jquery' ), $this->version, false );
 
 		// Localize the script with the ajaxurl
