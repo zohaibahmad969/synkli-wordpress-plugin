@@ -66,7 +66,6 @@ jQuery(document).ready(function($) {
 	                callback(countryCode);
 	            });
 	          },
-	          utilsScript: synkli_plugin_data.synkliPluginUrl + "js/utils.js" // just for 
 	      });
 	    
 	      $('.phone-field-only').on("focus click countrychange", function(e, countryData) {

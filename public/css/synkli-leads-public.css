@@ -113,6 +113,9 @@
     transform-origin: center;
     animation: synkliLoaderAnimation 1.5s infinite linear;
 }
+.iti {
+    display: block!important;
+}
 .synkli-form-container .iti.iti--allow-dropdown.iti--separate-dial-code{
     max-width: 100%;
     width: 100%;
@@ -125,6 +128,13 @@
     color: white;
 }
 .synkli-form-container .iti__country.iti__highlight .iti__dial-code{
+    color: white;
+}
+.synkli-form-container .iti__selected-country {
+    padding-right: 5px;
+}
+.synkli-form-container .iti__selected-country:hover {
+    background-color: rgb(182 149 248);
     color: white;
 }
 
