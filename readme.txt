@@ -71,6 +71,19 @@ By using this plugin, you agree to the terms and conditions set forth by Synkli 
 
 For any queries or assistance regarding the SYNKLI Leads plugin, feel free to contact our support team at support@synkli.com.au
 
+== Screenshots ==
+
+1. Welcome Page
+2. API Key Connection Page
+3. Content Page where user can change form title and description
+4. Style Page where user can choose diiferent form styles.
+5. Emails Page where user can configure email settings
+6. Shortcode Page
+7. Default Form Style
+8. Form Light Version with Synkli Branding
+9. Form Dark Version with Synkli Branding
+10. Fully Customizable form where user can add custom css
+
 == Changelog ==
 
 * Version 1.0:
