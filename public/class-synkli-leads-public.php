@@ -71,17 +71,25 @@ class Synkli_Leads_Public {
 	 */
 	public function synkli_leads_enqueue_styles() {
 
-		wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/synkli-leads-public.css', array(), $this->version, 'all' );
+		// Check if the current post content contains the Synkli Leads shortcode.
 
-		// Check for custom CSS and add it inline if it exists
-		if (get_option('synkli_form_style_type') === 'synkli-style-custom') {
-			$custom_css = get_option('synkli_custom_css');
-			if (!empty($custom_css)) {
-				wp_add_inline_style($this->plugin_name, $custom_css);
+		global $post;
+
+		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'synkli_leads_form' ) ) {
+			// Enqueue the CSS file only if the shortcode is present.
+			wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/synkli-leads-public.css', array(), $this->version, 'all' );
+
+			
+			// Check for custom CSS and add it inline if it exists
+			if (get_option('synkli_form_style_type') === 'synkli-style-custom') {
+				$custom_css = get_option('synkli_custom_css');
+				if (!empty($custom_css)) {
+					wp_add_inline_style($this->plugin_name, $custom_css);
+				}
 			}
-		}
 
-		wp_enqueue_style( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'css/intlTelInput.css', array(), $this->version, 'all' );
+			wp_enqueue_style( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'css/intlTelInput.css', array(), $this->version, 'all' );
+		}
 
 	}
 
@@ -92,12 +100,18 @@ class Synkli_Leads_Public {
 	 */
 	public function synkli_leads_enqueue_scripts() {
 
-		wp_enqueue_script( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'js/intlTelInput.js', array( 'jquery' ), $this->version, false );
-		wp_enqueue_script( $this->plugin_name . '-inputmask', plugin_dir_url( __FILE__ ) . 'js/jquery.inputmask.js', array( 'jquery' ), $this->version, false );
-		wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-leads-public.js', array( 'jquery' ), $this->version, false );
+		global $post;
 
-		// Localize the script with the ajaxurl
-        wp_localize_script($this->plugin_name, 'synkli_plugin_data', array('ajaxurl' => admin_url('admin-ajax.php') , 'synkliPluginUrl' => plugin_dir_url( __FILE__ ) ));
+		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'synkli_leads_form' ) ) {
+					
+			wp_enqueue_script( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'js/intlTelInput.js', array( 'jquery' ), $this->version, false );
+			wp_enqueue_script( $this->plugin_name . '-inputmask', plugin_dir_url( __FILE__ ) . 'js/jquery.inputmask.js', array( 'jquery' ), $this->version, false );
+			wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-leads-public.js', array( 'jquery' ), $this->version, false );
+
+			// Localize the script with the ajaxurl
+	        wp_localize_script($this->plugin_name, 'synkli_plugin_data', array('ajaxurl' => admin_url('admin-ajax.php') , 'synkliPluginUrl' => plugin_dir_url( __FILE__ ) ));
+
+		}
 
 	}
 	
