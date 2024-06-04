@@ -6,7 +6,7 @@
  * A class definition that includes attributes and functions used across both the
  * public-facing side of the site and the admin area.
  *
- * @link       https://https://www.synkli.com
+ * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
  * @package    Synkli_Capture
@@ -25,7 +25,7 @@
  * @since      1.0.0
  * @package    Synkli_Capture
  * @subpackage Synkli_Capture/includes
- * @author     Zohaib Ahmad <zohaibahmad969@gmail.com>
+ * @author     Synkli <support@synkli.com.au>
  */
 
 

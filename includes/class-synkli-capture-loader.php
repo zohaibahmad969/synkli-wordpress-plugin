@@ -3,7 +3,7 @@
 /**
  * Register all actions and filters for the plugin
  *
- * @link       https://https://www.synkli.com
+ * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
  * @package    Synkli_Capture
@@ -19,7 +19,7 @@
  *
  * @package    Synkli_Capture
  * @subpackage Synkli_Capture/includes
- * @author     Zohaib Ahmad <zohaibahmad969@gmail.com>
+ * @author     Synkli <support@synkli.com.au>
  */
 
 

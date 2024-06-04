@@ -3,7 +3,7 @@
 /**
  * Fired during plugin activation
  *
- * @link       https://https://www.synkli.com
+ * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
  * @package    Synkli_Capture

@@ -5,7 +5,7 @@
  *
  * This file is used to markup the public-facing aspects of the plugin.
  *
- * @link       https://https://www.synkli.com
+ * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
  * @package    Synkli_Capture
