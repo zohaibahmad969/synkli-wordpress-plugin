@@ -22,7 +22,7 @@
  * @link       https://https://www.synkli.com
  * @since      1.0.0
  *
- * @package    Synkli_Leads
+ * @package    Synkli_Capture
  */
 
 // If uninstall not called from WordPress, then exit.
