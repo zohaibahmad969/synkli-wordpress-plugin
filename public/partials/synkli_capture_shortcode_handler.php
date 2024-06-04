@@ -26,13 +26,13 @@
 	// First Name
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="first_name">First Name:</label>';
-	$output .= '<input type="text" name="first_name" class="text-field-only" id="leadFirstName" required>';
+	$output .= '<input type="text" name="first_name" class="text-field-only" id="leadFirstName" maxlength="60" required>';
 	$output .= '</div>';
 	
 	// Last Name
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="last_name">Last Name:</label>';
-	$output .= '<input type="text" name="last_name" class="text-field-only" id="leadLastName" required>';
+	$output .= '<input type="text" name="last_name" class="text-field-only" id="leadLastName" maxlength="60" required>';
 	$output .= '</div>';
 
 	$output .= '</div>';
@@ -40,7 +40,7 @@
 	// Email
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="email">Email:</label>';
-	$output .= '<input type="email" name="email" id="leadEmail" class="email-field-only" required>';
+	$output .= '<input type="email" name="email" id="leadEmail" class="email-field-only" maxlength="60" required>';
 	$output .= '</div>';
 	
 	// Phone
@@ -52,7 +52,7 @@
 	// Message
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="message">Message:</label>';
-	$output .= '<textarea name="message" id="leadMessage" class="textNumberString-field-only" required></textarea>';
+	$output .= '<textarea name="message" id="leadMessage" class="textNumberString-field-only" maxlength="2000" required></textarea>';
 	$output .= '</div>';
 
 	// Synkli Messages
