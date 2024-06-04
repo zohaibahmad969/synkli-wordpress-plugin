@@ -71,6 +71,20 @@ By using this plugin, you agree to the terms and conditions set forth by Synkli 
 
 For any queries or assistance regarding the SYNKLI Leads plugin, feel free to contact our support team at support@synkli.com.au
 
+== Frequently Asked Questions ==
+
+= Where do I find the settings for the Synkli Leads plugin? =
+
+Once the plugin is activated, you can find the settings under the "Synkli Leads" menu item in your WordPress dashboard.
+
+= How do I obtain my Synkli API key? =
+
+To obtain your Synkli API key, log in to your Synkli account at https://partners.synkli.com.au/. Navigate to the API settings section to generate or view your API key.
+
+= How can I get support for the Synkli Leads plugin? =
+
+For support, please visit our support page at https://synkli.com.au/help-and-support/ or email us at support@synkli.com.au. Provide as much detail as possible about your issue to help us assist you effectively.
+
 == Screenshots ==
 
 1. Welcome Page
