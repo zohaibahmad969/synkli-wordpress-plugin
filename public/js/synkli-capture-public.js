@@ -154,14 +154,13 @@ jQuery(document).ready(function($) {
 				// Handle success response
 				console.log('API call successful:', response);
 
-
-
 				// Send user email about form submission
 				formData = {};
 				crnt.serializeArray().forEach(function(item) {
 					formData[item.name] = item.value.replace(/<[^>]*>?/gm, '');
 				});
 				formData['action'] = 'synkli_send_email';
+				formData['phone_number'] = leadPhone.getNumber();
 
 				$.ajax({
 					type: 'POST',
