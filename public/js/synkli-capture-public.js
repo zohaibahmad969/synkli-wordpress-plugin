@@ -177,7 +177,7 @@ jQuery(document).ready(function($) {
 						crnt.find("input[type='text'],input[type='email'],input[type='tel'], textarea").val('');
 						
 						// Enable Button
-						$(".synkli-form-field-submit-btn-wrap input").attr("disabled","true");
+						$(".synkli-form-field-submit-btn-wrap input").removeAttr("disabled");
 					},
 					error: function(xhr, status, error) {
 						// Handle error response
