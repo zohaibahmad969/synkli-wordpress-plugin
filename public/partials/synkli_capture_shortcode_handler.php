@@ -37,7 +37,7 @@
 
 	$output .= '</div>';
 
-	$output .= '<div class="synkli-form-field-group">';
+	$output .= '<div class="synkli-form-email-phone-field-group">';
 
 	// Email
 	$output .= '<div class="synkli-form-field">';
