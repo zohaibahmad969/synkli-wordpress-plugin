@@ -147,7 +147,7 @@ class Synkli_Capture_Public {
         $first_name = isset($_POST['first_name']) ? sanitize_text_field( wp_unslash( $_POST['first_name'] ) ) : '';
         $last_name = isset($_POST['last_name']) ? sanitize_text_field( wp_unslash( $_POST['last_name'] ) ) : '';
         $email = isset($_POST['email']) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
-        $phone = isset($_POST['phone']) ? sanitize_text_field( wp_unslash( $_POST['phone'] ) ) : '';
+        $phone = isset($_POST['phone']) ? sanitize_text_field( wp_unslash( $_POST['phone_number'] ) ) : '';
         $message = isset($_POST['message']) ? sanitize_textarea_field( wp_unslash( $_POST['message'] ) ) : '';
 
         // Email configuration
