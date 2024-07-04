@@ -97,11 +97,11 @@
     color: red;
     display: none;
 }
-.synkli-form-container .synkli-loader {
+.synkli-loader {
     position: relative;
 }
   
-.synkli-form-container .synkli-loader:before {
+.synkli-loader:before {
     content: '';
     position: absolute;
     bottom: 0;
