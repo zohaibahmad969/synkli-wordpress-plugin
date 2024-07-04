@@ -122,6 +122,9 @@ jQuery(document).ready(function($) {
 
 
 		$(".synkli-form-field-submit-btn-wrap").addClass('synkli-loader');
+        
+	        // Disable button
+	        $(".synkli-form-field-submit-btn-wrap input").attr("disabled","true");
 
 		// Sanitize form field values
 		var formData = {};
@@ -173,6 +176,9 @@ jQuery(document).ready(function($) {
 						$(".synkli-form-field-submit-btn-wrap").removeClass('synkli-loader');
 						$(".synkli-form-success-message").show();
 						crnt.find("input[type='text'],input[type='email'],input[type='tel'], textarea").val('');
+						
+						// Enable Button
+						$(".synkli-form-field-submit-btn-wrap input").attr("disabled","true");
 					},
 					error: function(xhr, status, error) {
 						// Handle error response
