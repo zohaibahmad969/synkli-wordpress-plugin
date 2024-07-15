@@ -4,13 +4,14 @@
 	if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
 	// Generate the HTML for the form
-    $output = '<div class="' . (get_option("synkli_form_style_type") !== 'synkli-style-custom' ? 'synkli-form-container' : '') . ' '.get_option("synkli_form_style_type").' ">';
+    $output = '<div class="' . (get_option('synkli_form_style_type') !== 'synkli-style-custom' ? 'synkli-form-container ' : '') . esc_attr(get_option('synkli_form_style_type', '')) . '">';
 
 	// Generate the HTML for the form
-	$output .= '<form method="post" id="synkli_capture_form" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">';
-	$output .= '<h2 class="synkli-form-title">'.(!empty(get_option("synkli_form_title")) ? get_option("synkli_form_title") : 'Contact <span>Us</span>' ).'</h2>';
-	$output .= '<p class="synkli-form-description">'.(!empty(get_option("synkli_form_description")) ? get_option("synkli_form_description") : 'We would love to hear from you! Please fill out the form below, and we will get back to you as soon as possible.' ).'</p>';
-	$output .= '<input type="hidden" id="synkli_api_key" name="api_key" value="'.get_option("synkli_api_key").'">';
+	$output .= '<form method="post" id="synkli_capture_form" action="' . esc_url(admin_url('admin-post.php')) . '">';
+	$output .= '<h2 class="synkli-form-title">' . ( !empty(get_option("synkli_form_title")) ? esc_html(get_option("synkli_form_title")) : 'Contact <span>Us</span>' ) . '</h2>';
+	$output .= '<p class="synkli-form-description">' . ( !empty(get_option("synkli_form_description")) ? esc_html(get_option("synkli_form_description")) : 'We would love to hear from you! Please fill out the form below, and we will get back to you as soon as possible.' ) . '</p>';
+	$output .= '<input type="hidden" id="synkli_api_key" name="api_key" value="' . esc_attr(get_option("synkli_api_key")) . '">';
+
 	
 	
 	// Capture nonce field output
@@ -36,7 +37,9 @@
 	$output .= '</div>';
 
 	$output .= '</div>';
-	
+
+	$output .= '<div class="synkli-form-email-phone-field-group">';
+
 	// Email
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="email">Email:</label>';
@@ -49,6 +52,8 @@
 	$output .= '<input type="tel" name="phone_number" id="phone" class="phone-field-only" required>';
 	$output .= '</div>';
 	
+	$output .= '</div>';
+
 	// Message
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="message">Message:</label>';
@@ -57,7 +62,7 @@
 
 	// Synkli Messages
 	$output .= '<div class="synkli-form-messages">';
-	$output .= '<p class="synkli-form-success-message">'.( !empty(get_option("synkli_form_success_message")) ? get_option("synkli_form_success_message") : 'Your data has been saved.' ).'</p>';
+	$output .= '<p class="synkli-form-success-message">' . ( !empty(get_option("synkli_form_success_message")) ? esc_html(get_option("synkli_form_success_message")) : 'Your data has been saved.' ) . '</p>';
 	$output .= '<p class="synkli-form-error-message"></p>';
 	$output .= '</div>';
 	

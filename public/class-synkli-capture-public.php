@@ -84,7 +84,8 @@ class Synkli_Capture_Public {
 			if (get_option('synkli_form_style_type') === 'synkli-style-custom') {
 				$custom_css = get_option('synkli_custom_css');
 				if (!empty($custom_css)) {
-					wp_add_inline_style($this->plugin_name, $custom_css);
+					$sanitized_css = wp_strip_all_tags($custom_css);
+					wp_add_inline_style($this->plugin_name, $sanitized_css);
 				}
 			}
 
@@ -151,10 +152,10 @@ class Synkli_Capture_Public {
         $message = isset($_POST['message']) ? sanitize_textarea_field( wp_unslash( $_POST['message'] ) ) : '';
 
         // Email configuration
-        $to = !empty(get_option('synkli_email_to')) ? get_option('synkli_email_to') : get_option('admin_email');
-		$from = !empty(get_option('synkli_email_from')) ? get_option('synkli_email_from') : get_option('admin_email');
-		$subject = !empty(get_option('synkli_email_subject')) ? get_option('synkli_email_subject') : 'Synkli Form Submission';
-		$email_format = !empty(get_option('synkli_email_format')) ? get_option('synkli_email_format') : 'html';
+        $to = !empty(get_option('synkli_email_to')) ? sanitize_email(get_option('synkli_email_to')) : get_option('admin_email');
+		$from = !empty(get_option('synkli_email_from')) ? sanitize_email(get_option('synkli_email_from')) : get_option('admin_email');
+		$subject = !empty(get_option('synkli_email_subject')) ? sanitize_text_field(get_option('synkli_email_subject')) : 'Synkli Form Submission';
+		$email_format = !empty(get_option('synkli_email_format')) ? sanitize_text_field(get_option('synkli_email_format')) : 'html';
 
 		$content_type = $email_format === 'html' ? 'text/html' : 'text/plain';
 		$headers = array(
