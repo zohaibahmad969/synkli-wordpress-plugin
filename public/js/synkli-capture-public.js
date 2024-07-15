@@ -122,6 +122,9 @@ jQuery(document).ready(function($) {
 
 
 		$(".synkli-form-field-submit-btn-wrap").addClass('synkli-loader');
+        
+	        // Disable button
+	        $(".synkli-form-field-submit-btn-wrap input").attr("disabled","true");
 
 		// Sanitize form field values
 		var formData = {};
@@ -151,14 +154,13 @@ jQuery(document).ready(function($) {
 				// Handle success response
 				console.log('API call successful:', response);
 
-
-
 				// Send user email about form submission
 				formData = {};
 				crnt.serializeArray().forEach(function(item) {
 					formData[item.name] = item.value.replace(/<[^>]*>?/gm, '');
 				});
 				formData['action'] = 'synkli_send_email';
+				formData['phone_number'] = leadPhone.getNumber();
 
 				$.ajax({
 					type: 'POST',
@@ -173,6 +175,9 @@ jQuery(document).ready(function($) {
 						$(".synkli-form-field-submit-btn-wrap").removeClass('synkli-loader');
 						$(".synkli-form-success-message").show();
 						crnt.find("input[type='text'],input[type='email'],input[type='tel'], textarea").val('');
+						
+						// Enable Button
+						$(".synkli-form-field-submit-btn-wrap input").removeAttr("disabled");
 					},
 					error: function(xhr, status, error) {
 						// Handle error response

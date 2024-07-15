@@ -51,6 +51,8 @@
 	$output .= '<label for="phone">Phone:</label>';
 	$output .= '<input type="tel" name="phone_number" id="phone" class="phone-field-only" required>';
 	$output .= '</div>';
+
+	$output .= '</div>';
 	
 	$output .= '</div>';
 
