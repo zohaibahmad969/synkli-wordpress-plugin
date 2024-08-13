@@ -117,17 +117,9 @@ This plugin is distributed in the hope that it will be useful, but WITHOUT ANY W
 
 You should have received a copy of the GNU General Public License along with this plugin; if not, see [http://www.gnu.org/licenses/gpl-2.0.html](http://www.gnu.org/licenses/gpl-2.0.html).
 
-== Included Libraries ==
+== Included CDN for country flag images ==
 
-== International Telephone Input ==
-* **Version**: 23.0.10
-* **Repository**: [https://github.com/jackocnr/intl-tel-input](https://github.com/jackocnr/intl-tel-input)
-* **License**: MIT License
-
-== jQuery Inputmask ==
-* **Version**: 5.0.9
-* **Repository**: [https://github.com/RobinHerbots/Inputmask](https://github.com/RobinHerbots/Inputmask)
-* **License**: MIT License
+The synkli Capture plugin uses country flag images from the cdn https://flagcdn.com
 
 == Disclaimer ==
 The SYNKLI Capture plugin is provided as-is, without any warranty or guarantee. We shall not be liable for any damages or losses arising from the use or misuse of this plugin.

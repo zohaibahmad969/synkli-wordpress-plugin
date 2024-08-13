@@ -49,9 +49,23 @@
 	// Phone
 	$output .= '<div class="synkli-form-field">';
 	$output .= '<label for="phone">Phone:</label>';
-	$output .= '<input type="tel" name="phone_number" id="phone" class="phone-field-only" required>';
-	$output .= '</div>';
-
+	$output .= '<div class="phone-input-container">
+					<div class="synkli-country-selector">
+						<div class="synkli-country-code-wrapper">
+							<img id="synkli-flag" src="https://flagcdn.com/w320/au.png" alt="Country Flag" class="synkli-flag">
+							<input type="text" id="synkli-country-code" placeholder="+61" class="synkli-country-code" readonly>
+						</div>
+						<div class="synkli-country-list-wrapper">
+							<div class="synkli-text-center">
+							<input type="text" id="synkli-country-search" placeholder="Search here .." class="synkli-country-search">
+							</div>
+							<ul id="synkli-country-list" class="synkli-country-list">
+							<!-- List will come from script -->
+							</ul>
+						</div>
+						</div>
+						<input type="text" name="phone_number" id="synkli-phone" class="synkli-phone-field-only" required placeholder="0 0000 0000" maxLength="9">
+					</div>';
 	$output .= '</div>';
 	
 	$output .= '</div>';

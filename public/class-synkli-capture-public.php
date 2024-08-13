@@ -88,8 +88,6 @@ class Synkli_Capture_Public {
 					wp_add_inline_style($this->plugin_name, $sanitized_css);
 				}
 			}
-
-			wp_enqueue_style( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'css/intlTelInput.css', array(), $this->version, 'all' );
 		}
 
 	}
@@ -105,8 +103,6 @@ class Synkli_Capture_Public {
 
 		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'synkli_capture_form' ) ) {
 					
-			wp_enqueue_script( $this->plugin_name . '-intlTelInput', plugin_dir_url( __FILE__ ) . 'js/intlTelInput.js', array( 'jquery' ), $this->version, false );
-			wp_enqueue_script( $this->plugin_name . '-inputmask', plugin_dir_url( __FILE__ ) . 'js/jquery.inputmask.js', array( 'jquery' ), $this->version, false );
 			wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-capture-public.js', array( 'jquery' ), $this->version, false );
 
 			// Localize the script with the ajaxurl
