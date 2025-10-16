@@ -9,8 +9,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  */
 
 /**
@@ -23,8 +23,8 @@
  * version of the plugin.
  *
  * @since      1.0.0
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  * @author     Synkli <support@synkli.com.au>
  */
 
@@ -33,7 +33,7 @@
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
 
-class Synkli_Capture {
+class Crm_Leads {
 
 	/**
 	 * The loader that's responsible for maintaining and registering all hooks that power
@@ -41,7 +41,7 @@ class Synkli_Capture {
 	 *
 	 * @since    1.0.0
 	 * @access   protected
-	 * @var      Synkli_Capture_Loader    $loader    Maintains and registers all hooks for the plugin.
+	 * @var      Crm_Leads_Loader    $loader    Maintains and registers all hooks for the plugin.
 	 */
 	protected $loader;
 
@@ -78,10 +78,9 @@ class Synkli_Capture {
 		} else {
 			$this->version = '1.0.0';
 		}
-		$this->plugin_name = 'synkli-capture';
+		$this->plugin_name = 'crm-leads';
 
 		$this->load_dependencies();
-		$this->set_locale();
 		$this->define_admin_hooks();
 		$this->define_public_hooks();
 
@@ -92,10 +91,9 @@ class Synkli_Capture {
 	 *
 	 * Include the following files that make up the plugin:
 	 *
-	 * - Synkli_Capture_Loader. Orchestrates the hooks of the plugin.
-	 * - Synkli_Capture_i18n. Defines internationalization functionality.
-	 * - Synkli_Capture_Admin. Defines all hooks for the admin area.
-	 * - Synkli_Capture_Public. Defines all hooks for the public side of the site.
+	 * - Crm_Leads_Loader. Orchestrates the hooks of the plugin.
+	 * - Crm_Leads_Admin. Defines all hooks for the admin area.
+	 * - Crm_Leads_Public. Defines all hooks for the public side of the site.
 	 *
 	 * Create an instance of the loader which will be used to register the hooks
 	 * with WordPress.
@@ -109,43 +107,20 @@ class Synkli_Capture {
 		 * The class responsible for orchestrating the actions and filters of the
 		 * core plugin.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-synkli-capture-loader.php';
-
-		/**
-		 * The class responsible for defining internationalization functionality
-		 * of the plugin.
-		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-synkli-capture-i18n.php';
+		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'includes/class-crm-leads-loader.php';
 
 		/**
 		 * The class responsible for defining all actions that occur in the admin area.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'admin/class-synkli-capture-admin.php';
+		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'admin/class-crm-leads-admin.php';
 
 		/**
 		 * The class responsible for defining all actions that occur in the public-facing
 		 * side of the site.
 		 */
-		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'public/class-synkli-capture-public.php';
+		require_once plugin_dir_path( dirname( __FILE__ ) ) . 'public/class-crm-leads-public.php';
 
-		$this->loader = new Synkli_Capture_Loader();
-
-	}
-
-	/**
-	 * Define the locale for this plugin for internationalization.
-	 *
-	 * Uses the Synkli_Capture_i18n class in order to set the domain and to register the hook
-	 * with WordPress.
-	 *
-	 * @since    1.0.0
-	 * @access   private
-	 */
-	private function set_locale() {
-
-		$plugin_i18n = new Synkli_Capture_i18n();
-
-		$this->loader->add_action( 'plugins_loaded', $plugin_i18n, 'load_plugin_textdomain' );
+		$this->loader = new Crm_Leads_Loader();
 
 	}
 
@@ -158,10 +133,10 @@ class Synkli_Capture {
 	 */
 	private function define_admin_hooks() {
 
-		$plugin_admin = new Synkli_Capture_Admin( $this->get_plugin_name(), $this->get_version() );
+		$plugin_admin = new Crm_Leads_Admin( $this->get_plugin_name(), $this->get_version() );
 
-		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'synkli_capture_enqueue_styles' );
-		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'synkli_capture_enqueue_scripts' );
+		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'crm_leads_enqueue_styles' );
+		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'crm_leads_enqueue_scripts' );
 
 	}
 
@@ -174,10 +149,10 @@ class Synkli_Capture {
 	 */
 	private function define_public_hooks() {
 
-		$plugin_public = new Synkli_Capture_Public( $this->get_plugin_name(), $this->get_version() );
+		$plugin_public = new Crm_Leads_Public( $this->get_plugin_name(), $this->get_version() );
 
-		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'synkli_capture_enqueue_styles' );
-		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'synkli_capture_enqueue_scripts' );
+		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'crm_leads_enqueue_styles' );
+		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'crm_leads_enqueue_scripts' );
 
 	}
 
@@ -205,7 +180,7 @@ class Synkli_Capture {
 	 * The reference to the class that orchestrates the hooks with the plugin.
 	 *
 	 * @since     1.0.0
-	 * @return    Synkli_Capture_Loader    Orchestrates the hooks of the plugin.
+	 * @return    Crm_Leads_Loader    Orchestrates the hooks of the plugin.
 	 */
 	public function get_loader() {
 		return $this->loader;

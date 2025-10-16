@@ -6,7 +6,7 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
+ * @package    Crm_Leads
  * @subpackage Synkli_Ceads/public
  */
 
@@ -16,15 +16,15 @@
  * Defines the plugin name, version, and two examples hooks for how to
  * enqueue the public-facing stylesheet and JavaScript.
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/public
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/public
  * @author     Synkli <support@synkli.com.au>
  */
 
  
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
-class Synkli_Capture_Public {
+class Crm_Leads_Public {
 
 	/**
 	 * The ID of this plugin.
@@ -57,10 +57,10 @@ class Synkli_Capture_Public {
 		$this->version = $version;
 		
 		// Register shortcode for synkli form leads
-        add_shortcode( 'synkli_capture_form', array( $this, 'synkli_capture_shortcode_handler' ) );
+        add_shortcode( 'crm_leads_form', array( $this, 'crm_leads_shortcode_handler' ) );
 
-		add_action('wp_ajax_synkli_send_email', array($this, 'synkli_capture_send_email_callback'));
-        add_action('wp_ajax_nopriv_synkli_send_email', array($this, 'synkli_capture_send_email_callback')); // For non-logged-in users
+		add_action('wp_ajax_synkli_send_email', array($this, 'crm_leads_send_email_callback'));
+        add_action('wp_ajax_nopriv_synkli_send_email', array($this, 'crm_leads_send_email_callback')); // For non-logged-in users
 
 	}
 
@@ -69,15 +69,15 @@ class Synkli_Capture_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function synkli_capture_enqueue_styles() {
+	public function crm_leads_enqueue_styles() {
 
-		// Check if the current post content contains the Synkli Capture shortcode.
+		// Check if the current post content contains the Crm Leads shortcode.
 
 		global $post;
 
-		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'synkli_capture_form' ) ) {
+		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'crm_leads_form' ) ) {
 			// Enqueue the CSS file only if the shortcode is present.
-			wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/synkli-capture-public.css', array(), $this->version, 'all' );
+			wp_enqueue_style( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'css/crm-leads-public.css', array(), $this->version, 'all' );
 
 			
 			// Check for custom CSS and add it inline if it exists
@@ -97,13 +97,13 @@ class Synkli_Capture_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function synkli_capture_enqueue_scripts() {
+	public function crm_leads_enqueue_scripts() {
 
 		global $post;
 
-		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'synkli_capture_form' ) ) {
+		if ( is_a( $post, 'WP_Post' ) && has_shortcode( $post->post_content, 'crm_leads_form' ) ) {
 					
-			wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/synkli-capture-public.js', array( 'jquery' ), $this->version, false );
+			wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/crm-leads-public.js', array( 'jquery' ), $this->version, false );
 
 			// Localize the script with the ajaxurl
 	        wp_localize_script($this->plugin_name, 'synkli_plugin_data', array('ajaxurl' => admin_url('admin-ajax.php') , 'synkliPluginUrl' => plugin_dir_url( __FILE__ ) ));
@@ -118,10 +118,10 @@ class Synkli_Capture_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function synkli_capture_shortcode_handler( $atts ) {
+	public function crm_leads_shortcode_handler( $atts ) {
 		// Process any attributes passed to the shortcode (if needed)
 	
-		include(dirname (__FILE__) . '/partials/synkli_capture_shortcode_handler.php');
+		include(dirname (__FILE__) . '/partials/crm_leads_shortcode_handler.php');
 	
 		return $output;
 	}
@@ -131,7 +131,7 @@ class Synkli_Capture_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function synkli_capture_send_email_callback() {
+	public function crm_leads_send_email_callback() {
 
 		// Verify nonce
 		if ( !isset( $_POST['synkli_email_nonce'] ) || !wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['synkli_email_nonce'] ) ), 'synkli_send_email' ) ) {

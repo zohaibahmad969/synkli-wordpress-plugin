@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/admin/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/admin/partials
  */
 
 
@@ -23,7 +23,7 @@
         <!-- <p class="synkli-header--description">Reach out to us anytime. </p> -->
     </div>
     <div class="synkli-navbar--wrap">
-        <?php include plugin_dir_path( __FILE__ ) . 'synkli-capture-admin-navbar.php'; ?>
+        <?php include plugin_dir_path( __FILE__ ) . 'crm-leads-admin-navbar.php'; ?>
     </div>
     <p class="synkli-activation--notice-description">
         If you ever find yourself in need of assistance or have any questions, please don't hesitate to reach out to us. 

@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/admin/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/admin/partials
  */
 
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
@@ -22,14 +22,14 @@
         <!-- <p class="synkli-header--description">Setup the Synkli connection to plugin. </p> -->
     </div>
     <div class="synkli-navbar--wrap">
-        <?php include plugin_dir_path( __FILE__ ) . 'synkli-capture-admin-navbar.php'; ?>
+        <?php include plugin_dir_path( __FILE__ ) . 'crm-leads-admin-navbar.php'; ?>
     </div>
     <div class="synkli-body">
-        <h3><?php echo esc_html( __( 'Please enter the following details to setup the connection:', 'synkli-capture' ) ); ?></h3>
+        <h3><?php echo esc_html( __( 'Please enter the following details to setup the connection:', 'crm-leads' ) ); ?></h3>
         <form method="post" action="options.php" class="synkli-form">
-            <?php settings_fields( 'synkli_capture_api_settings' ); ?>
+            <?php settings_fields( 'crm_leads_api_settings' ); ?>
             <div class="form-group">
-                <label><?php echo esc_html__( 'Synkli API Key', 'synkli-capture' ); ?></label>
+                <label><?php echo esc_html__( 'Synkli API Key', 'crm-leads' ); ?></label>
                 <input type="text" name="synkli_api_key" value="<?php echo esc_attr( get_option( 'synkli_api_key' ) ); ?>" />
             </div>
             <div class="form-group">

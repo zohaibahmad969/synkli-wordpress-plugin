@@ -7,7 +7,7 @@
     $output = '<div class="' . (get_option('synkli_form_style_type') !== 'synkli-style-custom' ? 'synkli-form-container ' : '') . esc_attr(get_option('synkli_form_style_type', '')) . '">';
 
 	// Generate the HTML for the form
-	$output .= '<form method="post" id="synkli_capture_form" action="' . esc_url(admin_url('admin-post.php')) . '">';
+	$output .= '<form method="post" id="crm_leads_form" action="' . esc_url(admin_url('admin-post.php')) . '">';
 	$output .= '<h2 class="synkli-form-title">' . ( !empty(get_option("synkli_form_title")) ? esc_html(get_option("synkli_form_title")) : 'Contact <span>Us</span>' ) . '</h2>';
 	$output .= '<p class="synkli-form-description">' . ( !empty(get_option("synkli_form_description")) ? esc_html(get_option("synkli_form_description")) : 'We would love to hear from you! Please fill out the form below, and we will get back to you as soon as possible.' ) . '</p>';
 	$output .= '<input type="hidden" id="synkli_api_key" name="api_key" value="' . esc_attr(get_option("synkli_api_key")) . '">';

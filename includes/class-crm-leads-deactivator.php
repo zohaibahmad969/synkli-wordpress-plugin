@@ -6,8 +6,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  */
 
 /**
@@ -16,15 +16,15 @@
  * This class defines all code necessary to run during the plugin's deactivation.
  *
  * @since      1.0.0
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  * @author     Synkli <support@synkli.com.au>
  */
 
 
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
-class Synkli_Capture_Deactivator {
+class Crm_Leads_Deactivator {
 
 	/**
 	 * Short Description. (use period)

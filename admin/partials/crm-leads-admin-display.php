@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/admin/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/admin/partials
  */
 
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
@@ -21,10 +21,10 @@
 <div class="synkli-wrap synkli-dashboard">
     <div class="synkli-header">
         <h2 class="synkli-header--title">Dashboard</h2>
-        <!-- <p class="synkli-header--description">Synkli Capture dashboard area. </p> -->
+        <!-- <p class="synkli-header--description">Crm Leads dashboard area. </p> -->
     </div>
     <div class="synkli-navbar--wrap">
-        <?php include plugin_dir_path( __FILE__ ) . 'synkli-capture-admin-navbar.php'; ?>
+        <?php include plugin_dir_path( __FILE__ ) . 'crm-leads-admin-navbar.php'; ?>
     </div>
     <div class="synkli-body">
         <?php
@@ -46,7 +46,7 @@
                 <div class="synkli-activation--notice" style="background-image:url(<?php echo esc_url( plugin_dir_url( dirname( __FILE__ ) ) . '/images/notice-bg.png' ); ?>);min-height: 320px;">
                     <h4 class="synkli-activation--notice-subtitle text-black">Setup!</h4>
                     <h2 class="synkli-activation--notice-title">Please set up the connection to Synkli in order to send leads to your Synkli account.</h2>
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=synkli-capture-connection' ) ); ?>" class="synkli-link-btn">Connect Now</a>
+                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-connection' ) ); ?>" class="synkli-link-btn">Connect Now</a>
                 </div>
             <?php    
             }

@@ -7,7 +7,7 @@ Requires PHP:      7.0
 Stable tag:        1.0.0
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
-Tags:              Synkli CRM, Synkli Capture, Synkli
+Tags:              Synkli CRM, Crm Leads, Synkli
 
 
 Introducing SYNKLI Capture: Effortless Lead Generation and Management
@@ -34,7 +34,7 @@ Unlock the power of seamless lead generation and management with SYNKLI Capture,
 == Usage ==
 
 1. Navigate to the page or post where you want to display the form.
-2. Add the form using the provided shortcode [synkli_capture_form].
+2. Add the form using the provided shortcode [crm_leads_form].
 3. Publish the page or post, and the form will be ready for visitors to submit their information.
 
 == Configuration ==
@@ -73,15 +73,15 @@ For any queries or assistance regarding the SYNKLI Capture plugin, feel free to 
 
 == Frequently Asked Questions ==
 
-= Where do I find the settings for the Synkli Capture plugin? =
+= Where do I find the settings for the Crm Leads plugin? =
 
-Once the plugin is activated, you can find the settings under the "Synkli Capture" menu item in your WordPress dashboard.
+Once the plugin is activated, you can find the settings under the "Crm Leads" menu item in your WordPress dashboard.
 
 = How do I obtain my Synkli API key? =
 
 To obtain your Synkli API key, log in to your Synkli account at https://partners.synkli.com.au/. Navigate to the API settings section to generate or view your API key.
 
-= How can I get support for the Synkli Capture plugin? =
+= How can I get support for the Crm Leads plugin? =
 
 For support, please visit our support page at https://synkli.com.au/help-and-support/ or email us at support@synkli.com.au. Provide as much detail as possible about your issue to help us assist you effectively.
 

@@ -6,8 +6,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  */
 
 /**
@@ -17,8 +17,8 @@
  * the plugin, and register them with the WordPress API. Call the
  * run function to execute the list of actions and filters.
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/includes
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/includes
  * @author     Synkli <support@synkli.com.au>
  */
 
@@ -26,7 +26,7 @@
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
 
 
-class Synkli_Capture_Loader {
+class Crm_Leads_Loader {
 
 	/**
 	 * The array of actions registered with WordPress.

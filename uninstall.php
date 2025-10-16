@@ -22,7 +22,7 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
+ * @package    Crm_Leads
  */
 
 // If uninstall not called from WordPress, then exit.

@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/admin/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/admin/partials
  */
 
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
@@ -22,18 +22,18 @@
         <h2 class="synkli-header--title">Content</h2>
     </div>
     <div class="synkli-navbar--wrap">
-        <?php include plugin_dir_path( __FILE__ ) . 'synkli-capture-admin-navbar.php'; ?>
+        <?php include plugin_dir_path( __FILE__ ) . 'crm-leads-admin-navbar.php'; ?>
     </div>
     <div class="synkli-body">
-        <h3><?php echo esc_html__( 'You can change form title and short description here:', 'synkli-capture' ); ?></h3>
+        <h3><?php echo esc_html__( 'You can change form title and short description here:', 'crm-leads' ); ?></h3>
         <form method="post" action="options.php" class="synkli-form synkli-form-emails">
-            <?php settings_fields('synkli_capture_content_settings'); ?>
+            <?php settings_fields('crm_leads_content_settings'); ?>
             <div class="form-group">
-                <label><?php echo esc_html__( 'Form Title', 'synkli-capture' ); ?></label>
+                <label><?php echo esc_html__( 'Form Title', 'crm-leads' ); ?></label>
                 <td><input type="text" name="synkli_form_title" value="<?php echo esc_attr(get_option('synkli_form_title')); ?>" /></td>
             </div>
             <div class="form-group">
-                <label><?php echo esc_html__( 'Form Description', 'synkli-capture' ); ?></label>
+                <label><?php echo esc_html__( 'Form Description', 'crm-leads' ); ?></label>
                 <textarea name="synkli_form_description" rows="5"><?php echo esc_textarea(get_option('synkli_form_description')); ?></textarea>
             </div>
             <div class="form-group">

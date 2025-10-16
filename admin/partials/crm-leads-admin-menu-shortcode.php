@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/admin/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/admin/partials
  */
 
 
@@ -23,11 +23,11 @@
         <!-- <p class="synkli-header--description">Reach out to us anytime. </p> -->
     </div>
     <div class="synkli-navbar--wrap">
-        <?php include plugin_dir_path( __FILE__ ) . 'synkli-capture-admin-navbar.php'; ?>
+        <?php include plugin_dir_path( __FILE__ ) . 'crm-leads-admin-navbar.php'; ?>
     </div>
     <p class="synkli-activation--notice-description">
-        Here is your shortcode <span class="synkli-flexbox"><span class="synkli-shortcode-box">[synkli_capture_form]</span> <span class="synkli-copy-btn">Copy</span></span>
+        Here is your shortcode <span class="synkli-flexbox"><span class="synkli-shortcode-box">[crm_leads_form]</span> <span class="synkli-copy-btn">Copy</span></span>
         <br>
-        Use this shortcode to embed the Synkli Capture form on your page.
+        Use this shortcode to embed the Crm Leads form on your page.
     </p>
 </div>

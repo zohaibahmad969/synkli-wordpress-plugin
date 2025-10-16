@@ -8,8 +8,8 @@
  * @link       https://www.synkli.com.au
  * @since      1.0.0
  *
- * @package    Synkli_Capture
- * @subpackage Synkli_Capture/public/partials
+ * @package    Crm_Leads
+ * @subpackage Crm_Leads/public/partials
  */
 
  

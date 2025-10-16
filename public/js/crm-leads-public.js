@@ -166,7 +166,7 @@ jQuery(document).ready(function($) {
 	 * APi Call starts from here
 	************************************/ 
 
-    $(document).on('submit','#synkli_capture_form',function(event) {
+    $(document).on('submit','#crm_leads_form',function(event) {
         // Prevent the default form submission
         event.preventDefault();
 		$(".synkli-form-error-message").html('');
