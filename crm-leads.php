@@ -14,7 +14,7 @@
  *
  * @wordpress-plugin
  * Plugin Name:       CRM Leads
- * Plugin URI:        https://arzohatechnologies.com/
+ * Plugin URI:        https://synkli.com.au/
  * Description:       This plugin provides a Lead Form which you can add on website. And all the form leads will go to your Synkli account.
  * Version:           1.0.0
  * Author:            Zohaib Ahmad
