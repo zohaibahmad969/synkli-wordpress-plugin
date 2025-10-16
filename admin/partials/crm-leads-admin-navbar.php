@@ -1,50 +1,74 @@
 <?php
-
 /**
- * Provide a admin area view for the plugin Navbar
+ * Admin Navbar View for CRM Leads Plugin
  *
- * This file is used to markup the admin-facing aspects of the plugin.
- *
- * @link       https://www.synkli.com.au
- * @since      1.0.0
+ * Renders the admin navigation bar for different CRM Leads sections.
  *
  * @package    Crm_Leads
  * @subpackage Crm_Leads/admin/partials
+ * @since      1.0.0
+ * @author     Arzoha Technologies <info@arzohatechnologies.com>
+ * @link       https://arzohatechnologies.com
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
 
- if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
- 
+// Get the current admin page slug safely.
+// This code only reads the 'page' query var to highlight the current menu item.
+// No form data is processed here, so nonce verification is not required.
+$current_page = sanitize_text_field(
+    wp_unslash( filter_input( INPUT_GET, 'page', FILTER_SANITIZE_FULL_SPECIAL_CHARS ) )
+);
+
+$menu_items = array(
+	array(
+		'slug'  => 'crm_leads',
+		'icon'  => 'dashicons-screenoptions',
+		'title' => __( 'Dashboard', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-connection',
+		'icon'  => 'dashicons-admin-network',
+		'title' => __( 'Connection', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-content',
+		'icon'  => 'dashicons-edit',
+		'title' => __( 'Content', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-style',
+		'icon'  => 'dashicons-admin-appearance',
+		'title' => __( 'Style', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-emails',
+		'icon'  => 'dashicons-email',
+		'title' => __( 'Emails', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-shortcode',
+		'icon'  => 'dashicons-shortcode',
+		'title' => __( 'Shortcode', 'crm-leads' ),
+	),
+	array(
+		'slug'  => 'crm-leads-help',
+		'icon'  => 'dashicons-editor-help',
+		'title' => __( 'Help', 'crm-leads' ),
+	),
+);
 ?>
 
-
 <ul class="synkli-navbar">
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm_leads') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm_leads' ) ); ?>'">
-        <span class="dashicons dashicons-screenoptions"></span>
-        <span class="synkli-navbar--item-title">Dashboard</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-connection') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-connection' ) ); ?>'">
-        <span class="dashicons dashicons-admin-network"></span>
-        <span class="synkli-navbar--item-title">Connection</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-content') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-content' ) ); ?>'">
-        <span class="dashicons dashicons-edit"></span>
-        <span class="synkli-navbar--item-title">Content</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-style') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-style' ) ); ?>'">
-        <span class="dashicons dashicons-admin-appearance"></span>
-        <span class="synkli-navbar--item-title">Style</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-emails') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-emails' ) ); ?>'">
-        <span class="dashicons dashicons-email"></span>
-        <span class="synkli-navbar--item-title">Emails</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-shortcode') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-shortcode' ) ); ?>'">
-        <span class="dashicons dashicons-shortcode"></span>
-        <span class="synkli-navbar--item-title">Shortcode</span>
-    </li>
-    <li class="synkli-navbar--item <?php echo strpos($_SERVER['REQUEST_URI'], 'page=crm-leads-help') !== false ? "synkli-navbar--item-active" : ""; ?>" onclick="window.location.href='<?php echo esc_url( admin_url( 'admin.php?page=crm-leads-help' ) ); ?>'">
-        <span class="dashicons dashicons-editor-help"></span>
-        <span class="synkli-navbar--item-title">Help</span>
-    </li>
+	<?php foreach ( $menu_items as $item ) : 
+		$url       = esc_url( admin_url( 'admin.php?page=' . $item['slug'] ) );
+		$is_active = $current_page === $item['slug'] ? 'synkli-navbar--item-active' : '';
+	?>
+		<li class="synkli-navbar--item <?php echo esc_attr( $is_active ); ?>" onclick="window.location.href='<?php echo esc_js( esc_url( $url ) ); ?>'">
+			<span class="dashicons <?php echo esc_attr( $item['icon'] ); ?>"></span>
+			<span class="synkli-navbar--item-title"><?php echo esc_html( $item['title'] ); ?></span>
+		</li>
+	<?php endforeach; ?>
 </ul>

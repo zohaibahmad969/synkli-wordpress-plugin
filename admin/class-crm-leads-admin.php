@@ -3,7 +3,7 @@
 /**
  * The admin-specific functionality of the plugin.
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads
@@ -18,7 +18,7 @@
  *
  * @package    Crm_Leads
  * @subpackage Crm_Leads/admin
- * @author     Synkli <support@synkli.com.au>
+ * @author     Arzoha Technologies <info@arzohatechnologies.com>
  */
 
  if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
@@ -95,22 +95,127 @@ class Crm_Leads_Admin {
 	 */
 	public function synkli_initialize_settings() {
         
-        register_setting( 'crm_leads_api_settings', 'synkli_api_key' );
+       // === API Settings ===
+		register_setting(
+			'crm_leads_api_settings',
+			'synkli_api_key',
+			array(
+				'sanitize_callback' => 'sanitize_text_field',
+				'default' => ''
+			)
+		);
 
-		register_setting('crm_leads_content_settings', 'synkli_form_title');
-		register_setting('crm_leads_content_settings', 'synkli_form_description');
-		
-		register_setting('crm_leads_style_settings', 'synkli_form_style_type');
-		register_setting('crm_leads_style_settings', 'synkli_custom_css');
+		// === Content Settings ===
+		register_setting(
+			'crm_leads_content_settings',
+			'synkli_form_title',
+			array(
+				'sanitize_callback' => 'sanitize_text_field',
+				'default' => ''
+			)
+		);
 
-		register_setting('crm_leads_email_settings', 'synkli_email_to');
-		register_setting('crm_leads_email_settings', 'synkli_email_from');
-		register_setting('crm_leads_email_settings', 'synkli_email_subject');
-		register_setting('crm_leads_email_settings', 'synkli_email_headers');
-		register_setting('crm_leads_email_settings', 'synkli_email_body');
-		register_setting('crm_leads_email_settings', 'synkli_email_format');
-		register_setting('crm_leads_email_settings', 'synkli_form_success_message');
-		register_setting('crm_leads_email_settings', 'synkli_form_error_message');
+		register_setting(
+			'crm_leads_content_settings',
+			'synkli_form_description',
+			array(
+				'sanitize_callback' => 'wp_kses_post', // allows limited HTML
+				'default' => ''
+			)
+		);
+
+		// === Style Settings ===
+		register_setting(
+			'crm_leads_style_settings',
+			'synkli_form_style_type',
+			array(
+				'sanitize_callback' => 'sanitize_text_field',
+				'default' => 'default'
+			)
+		);
+
+		register_setting(
+			'crm_leads_style_settings',
+			'synkli_custom_css',
+			array(
+				'sanitize_callback' => 'wp_strip_all_tags', // strip potentially harmful code
+				'default' => ''
+			)
+		);
+
+		// === Email Settings ===
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_to',
+			array(
+				'sanitize_callback' => 'sanitize_email',
+				'default' => ''
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_from',
+			array(
+				'sanitize_callback' => 'sanitize_email',
+				'default' => ''
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_subject',
+			array(
+				'sanitize_callback' => 'sanitize_text_field',
+				'default' => ''
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_headers',
+			array(
+				'sanitize_callback' => 'sanitize_textarea_field',
+				'default' => ''
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_body',
+			array(
+				'sanitize_callback' => 'wp_kses_post', // allow basic HTML formatting
+				'default' => ''
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_email_format',
+			array(
+				'sanitize_callback' => 'sanitize_text_field',
+				'default' => 'html'
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_form_success_message',
+			array(
+				'sanitize_callback' => 'wp_kses_post',
+				'default' => __('Thank you! Your form was submitted successfully.', 'crm-leads')
+			)
+		);
+
+		register_setting(
+			'crm_leads_email_settings',
+			'synkli_form_error_message',
+			array(
+				'sanitize_callback' => 'wp_kses_post',
+				'default' => __('Something went wrong. Please try again.', 'crm-leads')
+			)
+		);
+
     }
 
 	/**

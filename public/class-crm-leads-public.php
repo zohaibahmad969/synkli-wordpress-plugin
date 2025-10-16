@@ -3,7 +3,7 @@
 /**
  * The public-facing functionality of the plugin.
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads
@@ -18,7 +18,7 @@
  *
  * @package    Crm_Leads
  * @subpackage Crm_Leads/public
- * @author     Synkli <support@synkli.com.au>
+ * @author     Arzoha Technologies <info@arzohatechnologies.com>
  */
 
  

@@ -8,17 +8,17 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              https://www.synkli.com.au
+ * @link              https://arzohatechnologies.com/
  * @since             1.0.0
  * @package           Crm_Leads
  *
  * @wordpress-plugin
- * Plugin Name:       Crm Leads
- * Plugin URI:        https://synkli.com.au/
+ * Plugin Name:       CRM Leads
+ * Plugin URI:        https://arzohatechnologies.com/
  * Description:       This plugin provides a Lead Form which you can add on website. And all the form leads will go to your Synkli account.
  * Version:           1.0.0
- * Author:            Synkli
- * Author URI:        https://synkli.com.au
+ * Author:            Zohaib Ahmad
+ * Author URI:        https://arzohatechnologies.com/
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       crm-leads
@@ -38,7 +38,7 @@ if ( ! defined( 'ABSPATH' ) ) exit; // Exit if accessed directly
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'SYNKLI_CAPTURE_VERSION', '1.0.0' );
+define( 'CRM_LEADS_VERSION', '1.0.0' );
 
 /**
  * The code that runs during plugin activation.

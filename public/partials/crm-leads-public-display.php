@@ -5,7 +5,7 @@
  *
  * This file is used to markup the public-facing aspects of the plugin.
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads

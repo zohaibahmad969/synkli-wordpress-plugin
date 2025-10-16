@@ -1,19 +1,18 @@
-=== SYNKLI Capture === 
+=== CRM Leads === 
 
-Contributors:      wordpressdotorg
 Requires at least: 5.0
-Tested up to:      6.5
+Tested up to:      6.8
 Requires PHP:      7.0
 Stable tag:        1.0.0
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Tags:              Synkli CRM, Crm Leads, Synkli
 
-Introducing SYNKLI Capture: Effortless Lead Generation and Management
+Introducing CRM Leads: Effortless Lead Generation and Management
 
 == Description ==
 
-Unlock the power of seamless lead generation and management with SYNKLI Capture, the ultimate plugin designed to elevate your WordPress website's capabilities. SYNKLI Capture integrates seamlessly with SYNKLI CRM, ensuring that every lead captured through your website is effortlessly synced with your CRM system, empowering you to nurture and convert leads with ease.
+Unlock the power of seamless lead generation and management with CRM Leads, the ultimate plugin designed to elevate your WordPress website's capabilities. CRM Leads integrates seamlessly with SYNKLI CRM, ensuring that every lead captured through your website is effortlessly synced with your CRM system, empowering you to nurture and convert leads with ease.
 
 == Features ==
 
@@ -21,11 +20,11 @@ Unlock the power of seamless lead generation and management with SYNKLI Capture,
 2. Automated Lead Sync: Bid farewell to manual data entry. All form submissions are automatically synchronized with your SYNKLI CRM account, ensuring that no lead slips through the cracks.
 3. Tailored Fields: Customize the form fields to capture the specific information you need from your leads. From basic contact details to custom qualifiers, tailor the form to suit your unique requirements.
 4. Real-time Updates: Stay in the loop with real-time updates of leads directly within your SYNKLI CRM dashboard. Instantly access newly captured leads and take action without delay.
-5. Streamlined Workflow: Say goodbye to tedious manual processes. SYNKLI Capture streamlines your lead generation and management process, saving you time and effort so you can focus on what matters most – converting leads into customers.
+5. Streamlined Workflow: Say goodbye to tedious manual processes. CRM Leads streamlines your lead generation and management process, saving you time and effort so you can focus on what matters most – converting leads into customers.
 
 == Installation ==
 
-1. Download the SYNKLI Capture plugin from the WordPress plugin repository or from the provided link.
+1. Download the CRM Leads plugin from the WordPress plugin repository or from the provided link.
 2. Upload the plugin files to the /wp-content/plugins/ directory, or install the plugin directly from the WordPress plugin dashboard.
 3. Activate the plugin through the 'Plugins' menu in WordPress.
 4. Configure the plugin settings by providing your SYNKLI CRM API credentials and customizing the form fields as per your requirements.
@@ -52,7 +51,7 @@ Unlock the power of seamless lead generation and management with SYNKLI Capture,
 
 == Third-Party Services ==
 
-This plugin relies on a third-party service to perform certain functions. Specifically, it interacts with the Synkli API to create leads. When a user submits the synkli Capture form, data is sent to the Synkli CRM API.
+This plugin relies on a third-party service to perform certain functions. Specifically, it interacts with the Synkli API to create leads. When a user submits the CRM Leads form, data is sent to the Synkli CRM API.
 
 ==  Service Details ==
 
@@ -69,7 +68,7 @@ By using this plugin, you agree to the terms and conditions set forth by Synkli 
 
 == Support ==
 
-For any queries or assistance regarding the SYNKLI Capture plugin, feel free to contact our support team at support@synkli.com.au
+For any queries or assistance regarding the CRM Leads plugin, feel free to contact our support team at info@arzohatechnologies.com
 
 == Frequently Asked Questions ==
 
@@ -83,7 +82,7 @@ To obtain your Synkli API key, log in to your Synkli account at https://partners
 
 = How can I get support for the Crm Leads plugin? =
 
-For support, please visit our support page at https://synkli.com.au/help-and-support/ or email us at support@synkli.com.au. Provide as much detail as possible about your issue to help us assist you effectively.
+For support, please visit our support page at https://synkli.com.au/help-and-support/ or email us at info@arzohatechnologies.com. Provide as much detail as possible about your issue to help us assist you effectively.
 
 == Screenshots ==
 
@@ -101,7 +100,7 @@ For support, please visit our support page at https://synkli.com.au/help-and-sup
 == Changelog ==
 
 * Version 1.0:
-    * Initial release of the SYNKLI Capture plugin.
+    * Initial release of the CRM Leads plugin.
 
 == Contributing ==
 
@@ -120,16 +119,16 @@ You should have received a copy of the GNU General Public License along with thi
 
 == Included CDN for country flag images ==
 
-The synkli Capture plugin uses country flag images from the cdn https://flagcdn.com
+The CRM Leads plugin uses country flag images from the cdn https://flagcdn.com
 
 
 == Disclaimer ==
-The SYNKLI Capture plugin is provided as-is, without any warranty or guarantee. We shall not be liable for any damages or losses arising from the use or misuse of this plugin.
+The CRM Leads plugin is provided as-is, without any warranty or guarantee. We shall not be liable for any damages or losses arising from the use or misuse of this plugin.
 
 == Credits ==
 
 Developed by MMMK TECHNOLOGIES PTY LTD.
 
 == Download ==
-You can download the latest version of the SYNKLI Capture plugin from the WordPress plugin repository.
+You can download the latest version of the CRM Leads plugin from the WordPress plugin repository.
 

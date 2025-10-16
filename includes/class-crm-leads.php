@@ -6,7 +6,7 @@
  * A class definition that includes attributes and functions used across both the
  * public-facing side of the site and the admin area.
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads
@@ -25,7 +25,7 @@
  * @since      1.0.0
  * @package    Crm_Leads
  * @subpackage Crm_Leads/includes
- * @author     Synkli <support@synkli.com.au>
+ * @author     Arzoha Technologies <info@arzohatechnologies.com>
  */
 
 
@@ -73,8 +73,8 @@ class Crm_Leads {
 	 * @since    1.0.0
 	 */
 	public function __construct() {
-		if ( defined( 'SYNKLI_CAPTURE_VERSION' ) ) {
-			$this->version = SYNKLI_CAPTURE_VERSION;
+		if ( defined( 'CRM_LEADS_VERSION' ) ) {
+			$this->version = CRM_LEADS_VERSION;
 		} else {
 			$this->version = '1.0.0';
 		}

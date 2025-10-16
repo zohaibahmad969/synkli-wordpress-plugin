@@ -5,7 +5,7 @@
  *
  * This file is used to markup the admin-facing aspects of the plugin.
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads
@@ -31,10 +31,10 @@
             if (get_option('synkli_api_key') !== "" && get_option('synkli_api_key') !== false) {
             ?>
                 <div class="synkli-activation--notice">
-                    <h4 class="synkli-activation--notice-subtitle">Welcome to SYNKLI Capture Dashboard!</h4>
-                    <h2 class="synkli-activation--notice-title">Congratulations on taking the first step towards effortless lead generation and management with SYNKLI CAPTURE.</h2>
+                    <h4 class="synkli-activation--notice-subtitle">Welcome to CRM Leads Dashboard!</h4>
+                    <h2 class="synkli-activation--notice-title">Congratulations on taking the first step towards effortless lead generation and management with CRM Leads.</h2>
                     <p class="synkli-activation--notice-description">
-                        SYNKLI Capture seamlessly integrates with SYNKLI CRM, ensuring that every lead captured through your WordPress website is synchronized in real-time, empowering you to nurture and convert leads with ease.
+                        CRM Leads seamlessly integrates with SYNKLI CRM, ensuring that every lead captured through your WordPress website is synchronized in real-time, empowering you to nurture and convert leads with ease.
                         <br><br>
                         Explore the intuitive features, streamline your workflow, and maximize the potential of your website to capture and manage leads effectively.
                     </p>

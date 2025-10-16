@@ -3,7 +3,7 @@
 /**
  * Register all actions and filters for the plugin
  *
- * @link       https://www.synkli.com.au
+ * @link       https://arzohatechnologies.com
  * @since      1.0.0
  *
  * @package    Crm_Leads
@@ -19,7 +19,7 @@
  *
  * @package    Crm_Leads
  * @subpackage Crm_Leads/includes
- * @author     Synkli <support@synkli.com.au>
+ * @author     Arzoha Technologies <info@arzohatechnologies.com>
  */
 
 
