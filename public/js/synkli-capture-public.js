@@ -87,7 +87,7 @@ jQuery(document).ready(function($) {
     countryData.forEach(function(country) {
       $countryList.append(
         `<li data-code="${country.code}" data-flag="${country.flag}" data-placeholder="${country.placeholder}" data-format="${country.format}">
-          <img src="${country.flag}"  loading="lazy" width="18px"> ${country.name} (${country.code})
+          ${country.name} (${country.code})
         </li>`
       );
     });

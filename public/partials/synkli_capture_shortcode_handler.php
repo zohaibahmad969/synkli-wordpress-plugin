@@ -52,7 +52,6 @@
 	$output .= '<div class="phone-input-container">
 					<div class="synkli-country-selector">
 						<div class="synkli-country-code-wrapper">
-							<img id="synkli-flag" src="https://flagcdn.com/w320/au.png" alt="Country Flag" class="synkli-flag">
 							<input type="text" id="synkli-country-code" placeholder="+61" class="synkli-country-code" readonly>
 						</div>
 						<div class="synkli-country-list-wrapper">
